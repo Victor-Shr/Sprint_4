@@ -8,7 +8,7 @@ public class BaseUtils {
     protected WebDriver driver;
 
     public WebDriver createDriver() {
-        driver = new ChromeDriver(); // Если нужно поменять браузер — меняем ТОЛЬКО ТУТ!
+        driver = new ChromeDriver();
         return driver;
     }
 
